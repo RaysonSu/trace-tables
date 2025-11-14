@@ -1,0 +1,16 @@
+<table class='table table-bordered text-center'>
+<thead><tr><th>a</th><th>i</th><th>OUTPUT</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>0</td><td></td></tr>
+<tr><td>0</td><td>1</td><td></td></tr>
+<tr><td>1</td><td>2</td><td></td></tr>
+<tr><td>3</td><td>3</td><td></td></tr>
+<tr><td>6</td><td>4</td><td></td></tr>
+<tr><td>10</td><td>5</td><td></td></tr>
+<tr><td>15</td><td>6</td><td></td></tr>
+<tr><td>21</td><td>7</td><td></td></tr>
+<tr><td>28</td><td>8</td><td></td></tr>
+<tr><td>36</td><td>9</td><td></td></tr>
+<tr><td>45</td><td></td><td>'45'</td></tr>
+</tbody>
+</table>

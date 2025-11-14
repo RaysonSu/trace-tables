@@ -1,0 +1,18 @@
+table.niceTable {
+  font-family: "Courier New", Courier, monospace;
+  border: 2px solid #000000;
+  text-align: center;
+  border-collapse: collapse;
+}
+table.niceTable td, table.niceTable th {
+  border: 1px solid #AAAAAA;
+  padding: 4px 4px;
+}
+table.niceTable thead {
+  background: #DDDDDD;
+}
+table.niceTable thead th {
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+}
